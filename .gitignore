@@ -1,0 +1,15 @@
+__pycache__/
+./pycache/
+
+.idea
+
+venv/
+./venv
+
+runs/
+data/
+
+finetuning-retinanet.zip
+
+video_teste.mp4
+resultado_video.mp4
