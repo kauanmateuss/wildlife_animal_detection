@@ -8,6 +8,9 @@ venv/
 
 runs/
 data/
+outputs/
+*.pth
+*.pt
 
 finetuning-retinanet.zip
 
